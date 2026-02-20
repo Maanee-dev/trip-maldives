@@ -1,0 +1,5 @@
+{
+  "name": "Trip Maldives",
+  "description": "AI-powered travel concierge for the Maldives. Discover, plan, and book your dream island escape with personalized recommendations.",
+  "requestFramePermissions": ["geolocation"]
+}
