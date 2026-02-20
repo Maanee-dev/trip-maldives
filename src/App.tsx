@@ -65,14 +65,14 @@ export default function App() {
                   >
                     <Palmtree className="text-white w-4 h-4" />
                   </motion.div>
-                  <span className="text-xs font-bold uppercase tracking-[0.3em] relative overflow-hidden inline-block">
+                  <div className="text-xs font-bold uppercase tracking-[0.3em] relative overflow-hidden inline-block">
                     <span className="relative z-10">Trip Maldives</span>
                     <motion.div 
                       animate={{ x: ['-100%', '200%'] }}
                       transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
                       className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1A1A1A]/5 to-transparent pointer-events-none"
                     />
-                  </span>
+                  </div>
                 </div>
                 <button onClick={toggleSidebar} className="p-2 hover:bg-[#1A1A1A]/5 rounded-xl transition-all text-[#1A1A1A]/40 hover:text-[#1A1A1A]">
                   <PanelLeftClose size={18} />
@@ -187,14 +187,14 @@ export default function App() {
               </button>
             )}
             <div className="flex flex-col">
-              <span className="text-[9px] uppercase tracking-[0.3em] font-bold text-[#1A1A1A]/30 relative overflow-hidden inline-block">
+              <div className="text-[9px] uppercase tracking-[0.3em] font-bold text-[#1A1A1A]/30 relative overflow-hidden inline-block">
                 <span className="relative z-10">Maldives Concierge</span>
                 <motion.div 
                   animate={{ x: ['-100%', '200%'] }}
                   transition={{ duration: 5, repeat: Infinity, ease: "linear" }}
                   className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1A1A1A]/5 to-transparent pointer-events-none"
                 />
-              </span>
+              </div>
               <span className="text-sm font-serif italic font-medium">Curating your escape</span>
             </div>
           </div>
@@ -234,14 +234,14 @@ export default function App() {
               exit={{ opacity: 0, scale: 0.95, y: 20 }}
               className="relative w-full max-w-md bg-white border border-[#1A1A1A]/5 rounded-[40px] p-10 shadow-2xl"
             >
-              <h2 className="text-3xl font-serif italic mb-8 relative overflow-hidden inline-block">
+              <div className="text-3xl font-serif italic mb-8 relative overflow-hidden inline-block">
                 <span className="relative z-10">Settings</span>
                 <motion.div 
                   animate={{ x: ['-100%', '200%'] }}
                   transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
                   className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1A1A1A]/5 to-transparent pointer-events-none"
                 />
-              </h2>
+              </div>
               <div className="space-y-6">
                 <div className="flex items-center justify-between p-4 bg-[#F5F2ED] rounded-2xl">
                   <span className="text-sm font-medium">Dark Mode</span>
@@ -290,14 +290,14 @@ export default function App() {
               <div className="w-16 h-16 bg-[#1A1A1A] rounded-full flex items-center justify-center mx-auto mb-8">
                 <Palmtree className="text-white w-8 h-8" />
               </div>
-              <h2 className="text-3xl font-serif italic mb-2 relative overflow-hidden inline-block">
+              <div className="text-3xl font-serif italic mb-2 relative overflow-hidden inline-block">
                 <span className="relative z-10">{authScreen === 'login' ? 'Welcome Back' : 'Join the Escape'}</span>
                 <motion.div 
                   animate={{ x: ['-100%', '200%'] }}
                   transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
                   className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1A1A1A]/5 to-transparent pointer-events-none"
                 />
-              </h2>
+              </div>
               <p className="text-[#1A1A1A]/40 text-sm mb-10">
                 {authScreen === 'login' ? 'Sign in to access your curated trips' : 'Create an account for bespoke planning'}
               </p>

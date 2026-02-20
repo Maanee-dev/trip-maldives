@@ -152,7 +152,7 @@ export const ChatInterface: React.FC<ChatInterfaceProps> = ({ onSelectResort }) 
                   
                   <div className={`flex flex-col gap-3 ${msg.role === 'user' ? 'items-end' : 'items-start'}`}>
                     {!msg.role.includes('user') && (
-                      <motion.span 
+                      <motion.div 
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         className="text-[9px] uppercase tracking-[0.3em] font-bold text-[#1A1A1A]/20 ml-1 relative overflow-hidden inline-block"
@@ -163,7 +163,7 @@ export const ChatInterface: React.FC<ChatInterfaceProps> = ({ onSelectResort }) 
                           transition={{ duration: 5, repeat: Infinity, ease: "linear" }}
                           className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1A1A1A]/5 to-transparent pointer-events-none"
                         />
-                      </motion.span>
+                      </motion.div>
                     )}
                     <motion.div 
                       layout
@@ -318,14 +318,14 @@ export const ChatInterface: React.FC<ChatInterfaceProps> = ({ onSelectResort }) 
             </div>
           </form>
           
-          <p className="text-[10px] text-[#1A1A1A]/20 text-center mt-4 font-bold uppercase tracking-[0.2em] relative overflow-hidden inline-block mx-auto w-full">
+          <div className="text-[10px] text-[#1A1A1A]/20 text-center mt-4 font-bold uppercase tracking-[0.2em] relative overflow-hidden inline-block mx-auto w-full">
             <span className="relative z-10">Bespoke AI Concierge • Trip Maldives</span>
             <motion.div 
               animate={{ x: ['-100%', '200%'] }}
               transition={{ duration: 6, repeat: Infinity, ease: "linear" }}
               className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1A1A1A]/5 to-transparent pointer-events-none"
             />
-          </p>
+          </div>
         </div>
       </div>
     </div>

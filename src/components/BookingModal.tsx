@@ -54,14 +54,14 @@ export const BookingModal: React.FC<BookingModalProps> = ({ resort, onClose }) =
             <div className="p-10">
               <div className="mb-8">
                 <span className="text-[10px] uppercase tracking-[0.3em] font-bold text-[#1A1A1A]/30">Reservation</span>
-                <h2 className="text-3xl font-serif italic text-[#1A1A1A] mt-2 relative overflow-hidden inline-block">
+                <div className="text-3xl font-serif italic text-[#1A1A1A] mt-2 relative overflow-hidden inline-block">
                   <span className="relative z-10">Secure your escape</span>
                   <motion.div 
                     animate={{ x: ['-100%', '200%'] }}
                     transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
                     className="absolute inset-0 bg-gradient-to-r from-transparent via-[#1A1A1A]/5 to-transparent pointer-events-none"
                   />
-                </h2>
+                </div>
                 <p className="text-[#1A1A1A]/40 text-sm mt-1">{resort.name}</p>
               </div>
 
@@ -139,14 +139,14 @@ export const BookingModal: React.FC<BookingModalProps> = ({ resort, onClose }) =
                 </div>
               </div>
               <div>
-                <h2 className="text-2xl font-serif italic text-white relative overflow-hidden inline-block">
+                <div className="text-2xl font-serif italic text-white relative overflow-hidden inline-block">
                   <span className="relative z-10">Securing your villa</span>
                   <motion.div 
                     animate={{ x: ['-100%', '200%'] }}
                     transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
                     className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent pointer-events-none"
                   />
-                </h2>
+                </div>
                 <p className="text-white/40 text-sm mt-3 max-w-xs mx-auto">Connecting to {resort.name} global reservation system...</p>
               </div>
             </div>
@@ -167,14 +167,14 @@ export const BookingModal: React.FC<BookingModalProps> = ({ resort, onClose }) =
                 />
               </motion.div>
               <div className="space-y-4">
-                <h2 className="text-3xl font-serif italic text-white relative overflow-hidden inline-block">
+                <div className="text-3xl font-serif italic text-white relative overflow-hidden inline-block">
                   <span className="relative z-10">Island Awaits</span>
                   <motion.div 
                     animate={{ x: ['-100%', '200%'] }}
                     transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
                     className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent pointer-events-none"
                   />
-                </h2>
+                </div>
                 <p className="text-white/40 text-sm max-w-xs mx-auto leading-relaxed">
                   Your reservation at {resort.name} is confirmed. <br />
                   A curated itinerary has been sent to your premium account.
